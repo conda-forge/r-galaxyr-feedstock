@@ -3,7 +3,7 @@
 
 package:
   name: r-galaxyr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f3bd698cf8100caf1c037f2cb81eb98d690b9799f859aef5b5b65b9e816e2892
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
